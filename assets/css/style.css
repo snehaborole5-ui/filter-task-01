@@ -1,0 +1,18 @@
+.all div{
+    height: 300px;
+    border : 1px solid #ededed;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+.orange div{
+    background-color: orange;
+}
+.yellogreen div{
+    background-color: yellowgreen;
+}
+.blueviolet div{
+    background-color: blueviolet;
+}
+.hotpink div{
+    background-color: hotpink;
+}
